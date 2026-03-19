@@ -1,16 +1,16 @@
 {
   "files": {
     "main.css": "/Modern-React-Portfolio/static/css/main.bf538fe7.css",
-    "main.js": "/Modern-React-Portfolio/static/js/main.f19686fd.js",
+    "main.js": "/Modern-React-Portfolio/static/js/main.5efc4fe6.js",
     "static/media/Ms_logo.png": "/Modern-React-Portfolio/static/media/Ms_logo.7637637e20adfa57843e.png",
     "static/media/Sadak logo.png": "/Modern-React-Portfolio/static/media/Sadak logo.034ff92358689a8f5f19.png",
     "static/media/schaffter-higher-secondary-school-tirunelveli-logo.png": "/Modern-React-Portfolio/static/media/schaffter-higher-secondary-school-tirunelveli-logo.899ea7567373d9d0e0ac.png",
     "index.html": "/Modern-React-Portfolio/index.html",
     "main.bf538fe7.css.map": "/Modern-React-Portfolio/static/css/main.bf538fe7.css.map",
-    "main.f19686fd.js.map": "/Modern-React-Portfolio/static/js/main.f19686fd.js.map"
+    "main.5efc4fe6.js.map": "/Modern-React-Portfolio/static/js/main.5efc4fe6.js.map"
   },
   "entrypoints": [
     "static/css/main.bf538fe7.css",
-    "static/js/main.f19686fd.js"
+    "static/js/main.5efc4fe6.js"
   ]
 }
